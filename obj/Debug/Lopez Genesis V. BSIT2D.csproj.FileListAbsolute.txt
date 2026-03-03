@@ -1,0 +1,7 @@
+C:\Users\1\source\repos\Lopez Genesis V. BSIT2D\Lopez Genesis V. BSIT2D\bin\Debug\Lopez_Genesis_V.BSIT2D.exe.config
+C:\Users\1\source\repos\Lopez Genesis V. BSIT2D\Lopez Genesis V. BSIT2D\bin\Debug\Lopez_Genesis_V.BSIT2D.exe
+C:\Users\1\source\repos\Lopez Genesis V. BSIT2D\Lopez Genesis V. BSIT2D\bin\Debug\Lopez_Genesis_V.BSIT2D.pdb
+C:\Users\1\source\repos\Lopez Genesis V. BSIT2D\Lopez Genesis V. BSIT2D\obj\Debug\Lopez Genesis V. BSIT2D.csproj.AssemblyReference.cache
+C:\Users\1\source\repos\Lopez Genesis V. BSIT2D\Lopez Genesis V. BSIT2D\obj\Debug\Lopez Genesis V. BSIT2D.csproj.CoreCompileInputs.cache
+C:\Users\1\source\repos\Lopez Genesis V. BSIT2D\Lopez Genesis V. BSIT2D\obj\Debug\Lopez_Genesis_V.BSIT2D.exe
+C:\Users\1\source\repos\Lopez Genesis V. BSIT2D\Lopez Genesis V. BSIT2D\obj\Debug\Lopez_Genesis_V.BSIT2D.pdb
